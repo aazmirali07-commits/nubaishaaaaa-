@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Surprise for Numisha ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&family=Patrick+Hand&display=swap');
+:root{--pink:#f2c5d5;--deep:#d87597;--ink:#805367;--paper:#fff8fb}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#fcecf1;color:var(--ink);font-family:Nunito,Arial,sans-serif;overflow-x:hidden}
+.page{display:none;width:min(1100px,94vw);min-height:600px;margin:24px auto;padding:28px;position:relative;border:2px dashed #e9b5c5;border-radius:30px;background:linear-gradient(135deg,#fffafd,#fff1f5);box-shadow:0 16px 45px #bd829533;overflow:hidden}
+.page.active{display:block;animation:appear .55s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(14px) scale(.99)}to{opacity:1;transform:none}}
+.sticker{position:absolute;z-index:2;animation:float 3s ease-in-out infinite;pointer-events:none}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-9px) rotate(5deg)}}
+.flower{font-size:42px;left:18px;top:14px}.kiss{font-size:40px;right:8%;top:18px}.ribbon{font-size:40px;right:24px;bottom:30px}.heart-sticker{font-size:38px;left:32px;bottom:34px}
+.home-layout{min-height:540px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;padding:28px 20px}
+.camera{width:min(100%,440px);margin:auto;background:#cce6dc;border:8px solid #8db6a7;border-radius:34px;padding:20px 20px 25px;box-shadow:inset 0 0 0 3px #f6fffb,0 12px 25px #628c7d33;transform:rotate(-2deg);position:relative}
+.camera:before{content:"♡  PRETYYYYYYY GIRLLLL  ♡";display:block;text-align:center;letter-spacing:3px;font-size:11px;font-weight:800;margin-bottom:16px;color:#527b6c}
+.photo-window{height:270px;background:#f7dce5;border:8px solid #547b6e;border-radius:16px;overflow:hidden}
+.photo-window img{width:100%;height:100%;object-fit:contain;display:block}
+.lens{position:absolute;right:20px;bottom:100px;width:66px;height:66px;border-radius:50%;background:radial-gradient(circle,#effff9 0 20%,#5c927e 22% 43%,#b9ddd0 45% 60%,#548675 62%);border:5px solid #6c9c8b}
+.camera:after{content:"CRYYY BABYYYYYYYYY";display:block;text-align:center;font-size:10px;letter-spacing:3px;font-weight:800;margin-top:17px;color:#527b6c}
+.words{text-align:center;padding:20px 10px}
+h1{font-family:'DM Serif Display',Georgia,serif;font-size:clamp(38px,5vw,64px);line-height:1.04;color:#e58eaa;text-shadow:2px 3px 0 #f7d2de,4px 5px 0 #fff;margin:0 0 20px}
+.quote{font-size:17px;line-height:1.7;color:#9a7180;margin:0 auto 28px;max-width:390px}
+.buttons{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+button{font:800 16px Nunito,Arial,sans-serif;cursor:pointer;border:1px solid #9b6b80;border-radius:999px;padding:12px 25px;color:#69485a;background:linear-gradient(#f9e0e9,#e9b7ca);box-shadow:0 4px 0 #c58ba1,0 8px 16px #c67b9333;transition:.18s}
+button:hover{transform:translateY(-3px);filter:brightness(1.04)}button:active{transform:translateY(2px);box-shadow:0 2px 0 #c58ba1}
+button.primary{color:white;background:linear-gradient(#f6b4c8,#d87597);box-shadow:0 5px 0 #b65e7b}
+button.secondary{background:linear-gradient(#f5c6d4,#d78aa2)}
+.footer{text-align:center;font-size:12px;letter-spacing:1px;margin-top:26px;color:#b38a99}
+.no-page,.password-page{min-height:540px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:35px 15px}
+.cat{font-size:clamp(110px,18vw,180px);animation:catwiggle 2.5s ease-in-out infinite}
+@keyframes catwiggle{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.no-title{font-family:'DM Serif Display',Georgia,serif;font-size:clamp(36px,6vw,62px);color:#e27f9e;margin:10px 0 24px}
+.back-button{font-size:15px;padding:11px 28px}
+.password-layout{width:min(850px,100%);display:grid;grid-template-columns:1fr 300px;gap:28px;align-items:center}
+.love-photo{position:relative;width:min(100%,380px);aspect-ratio:1;margin:auto;display:grid;place-items:center}
+.love-photo:before{content:"";position:absolute;inset:7%;background:#ed9db6;transform:rotate(-8deg);border:7px solid white;box-shadow:0 8px 22px #ad637b44}
+.love-photo img{position:relative;width:82%;height:82%;object-fit:contain;clip-path:polygon(50% 92%,10% 55%,4% 35%,10% 17%,27% 10%,50% 27%,73% 10%,90% 17%,96% 35%,90% 55%)}
+.teddy{font-size:82px;margin-top:-18px;z-index:2}
+.pad-wrap{background:#f28eae;border:8px solid #fff0f5;border-radius:28px;padding:20px;box-shadow:0 12px 24px #c76f8b44}
+.pad-title{font-size:12px;letter-spacing:1px;font-weight:800;color:white;margin-bottom:12px}
+.display{height:42px;background:#fff7fa;border-radius:12px;margin-bottom:14px;display:flex;align-items:center;justify-content:center;letter-spacing:10px;font-size:22px;color:#bd6683;font-weight:800}
+.keypad{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.key{padding:12px 0;background:#fff7fa;color:#bd6683;box-shadow:0 4px 0 #e8c2cf;font-size:18px;border:0}
+.message{min-height:24px;margin:12px 0 0;color:white;font-weight:800;font-size:13px}
+/* The reference-reel scrapbook screens */
+.striped{background:repeating-linear-gradient(90deg,#fff8df 0,#fff8df 28px,#f7e8bd 29px,#f7e8bd 43px);border:0;border-radius:8px;min-height:620px;padding:34px 22px;box-shadow:0 12px 35px #9e728033}
+.striped:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#e99ab4 1.5px,transparent 2px),radial-gradient(#8db4d7 1.5px,transparent 2px);background-size:105px 93px,130px 117px;background-position:18px 22px,65px 50px;opacity:.7;pointer-events:none}
+.striped-content{position:relative;z-index:1;min-height:540px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.pink-label{display:inline-block;min-width:220px;max-width:90%;padding:10px 24px;margin:4px auto 18px;border:2px solid #8d6879;border-radius:16px;background:#f4d6e4;color:#483847;font:26px 'Patrick Hand',cursive;box-shadow:0 4px 0 #e7b7ca}
+.sticker-cat{font-size:clamp(115px,20vw,185px);line-height:1.15;filter:drop-shadow(0 8px 4px #8e6a5730);margin:0 0 18px;animation:catwiggle 2.7s ease-in-out infinite}
+.sticker-cat.small{font-size:clamp(95px,16vw,150px)}
+.page-buttons{width:min(530px,100%);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:0 auto}
+.page-buttons button{min-width:145px}
+.tiny-note{font:17px 'Patrick Hand',cursive;color:#876578;margin:15px 0 0}
+.letter-layout{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;width:min(900px,100%);text-align:left}
+.letter-photo{background:#f2c2d3;padding:13px;border:8px solid #fff;border-radius:5px;box-shadow:0 8px 22px #a36b7b44;transform:rotate(-3deg)}
+.letter-photo img{width:100%;height:330px;object-fit:cover;display:block}
+.letter-card{background:linear-gradient(135deg,#f8dce8,#efc6d9);border:2px solid #d99db7;border-radius:12px;padding:25px 24px;color:#60485a;box-shadow:0 8px 20px #a36b7b22;font:18px/1.55 'Patrick Hand',cursive;transform:rotate(1deg)}
+.letter-card h2{font:28px 'Patrick Hand',cursive;text-align:center;margin:0 0 12px}
+.letter-card p{margin:0}
+.letter-card .buttons{margin-top:18px}
+.final-letter{font-size:16px}
+.sorry-page{padding:35px 24px 45px;text-align:center;position:relative;min-height:600px}
+.sorry-page:before{content:"SORRY  SORRY  SORRY  SORRY  SORRY";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;white-space:normal;text-align:center;word-break:break-word;font-family:Georgia,serif;font-weight:900;font-size:clamp(45px,9vw,110px);line-height:1.5;letter-spacing:8px;color:#f9dbe4;opacity:.42;transform:rotate(-18deg);pointer-events:none}
+.sorry-content{position:relative;z-index:1}
+.sorry-heading{font-family:'DM Serif Display',Georgia,serif;font-size:clamp(42px,7vw,76px);color:#dc7898;text-shadow:3px 4px #f8d1de;margin:5px 0 4px}
+.sorry-sub{font-size:clamp(17px,2.5vw,23px);font-weight:800;color:#a96880;margin:0 0 18px}
+.emoji-line{font-size:clamp(25px,4vw,38px);letter-spacing:8px;margin:12px 0 22px;animation:float 3s ease-in-out infinite}
+.memory-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:790px;margin:0 auto 25px}
+.memory-frame{aspect-ratio:1/1;padding:9px;background:linear-gradient(145deg,#fff,#f5bfd0);border:3px solid #fff;border-radius:18px;box-shadow:0 8px 18px #b96f8733;position:relative;transform:rotate(var(--tilt,-2deg))}
+.memory-frame:nth-child(2n){--tilt:2.5deg}.memory-frame:nth-child(3n){--tilt:-1deg}
+.memory-frame:after{content:"♡";position:absolute;right:7px;top:4px;color:#d77896;font-size:19px}
+.memory-frame img{width:100%;height:100%;object-fit:cover;border-radius:10px;display:block;background:#ffeaf0}
+.apology-text{font-family:'DM Serif Display',Georgia,serif;font-size:clamp(22px,3vw,32px);line-height:1.35;color:#a95e79;margin:12px auto 8px;max-width:720px}
+.sorry-repeat{font-weight:900;letter-spacing:5px;color:#e18aa6;font-size:clamp(17px,3vw,25px);margin:12px 0}
+.signature{color:#b27b8e;font-size:15px;font-weight:800}
+@media(max-width:720px){
+.page{padding:18px;min-height:0;margin:12px auto}.home-layout{grid-template-columns:1fr;gap:20px;padding:35px 5px 10px}.camera{max-width:340px}.photo-window{height:220px}.lens{width:54px;height:54px;bottom:88px}.words{padding:10px}.password-layout{grid-template-columns:1fr;gap:6px}.love-photo{max-width:260px}.teddy{font-size:65px}.pad-wrap{width:min(310px,100%);margin:0 auto}.footer{margin-top:18px}.flower{font-size:34px}.kiss{font-size:34px}.memory-grid{gap:9px}.memory-frame{padding:5px;border-radius:13px}.sorry-page{padding:35px 8px}.emoji-line{letter-spacing:3px}.striped{min-height:570px;padding:24px 12px}.striped-content{min-height:510px}.letter-layout{grid-template-columns:1fr;gap:18px;max-width:450px}.letter-photo img{height:230px}.letter-card{padding:20px;font-size:17px}.pink-label{font-size:23px}.page-buttons{justify-content:center}.page-buttons button{min-width:130px}
+}
+</style>
+</head>
+<body>
+<main>
+<section id="home" class="page active">
+<span class="sticker flower">🌸</span><span class="sticker kiss">💋</span><span class="sticker heart-sticker">💗</span><span class="sticker ribbon">🎀</span>
+<div class="home-layout">
+<div class="camera"><div class="photo-window"><img src="her-photo.jpeg.jpeg" alt="Your favourite person"></div><span class="lens"></span></div>
+<div class="words"><h1>DO YOU<br>WANT A<br>SURPRISE??</h1>
+<p class="quote">“TO THE MOSTTTTTT PRETIESTT GIRLLLLL.” ♡</p>
+<div class="buttons"><button class="primary" onclick="showPage('password')">YES!!</button><button class="secondary" onclick="showPage('no')">NO!!</button></div>
+<p class="footer">itniii mehnat or efforts sayyy banaya he plsssss end men mannnn janaaaa ♡</p></div>
+</div></section>
+
+<section id="no" class="page"><span class="sticker flower">✨</span><span class="sticker kiss">💗</span><div class="no-page"><div class="cat">🐱</div><h2 class="no-title">NOOOO!!!<br>YESSSSS PAYYYY CLICK KARENNNN PLSSS</h2><button class="back-button" onclick="showPage('home')">♡ BACK ♡</button></div></section>
+
+<section id="password" class="page">
+<span class="sticker flower">🌸</span><span class="sticker kiss">💋</span><span class="sticker heart-sticker">💗</span><span class="sticker ribbon">🎀</span>
+<div class="password-page"><div class="password-layout"><div><div class="love-photo"><img src="p 2.jpeg" alt="Our favourite picture"></div><div class="teddy">🧸</div></div>
+<div class="pad-wrap"><div class="pad-title">♡ ENTER THE SECRET CODE (HINT: THE DATE YOU REPLIED ME + YOUR BDAY!!) ♡</div><div id="display" class="display">••••</div>
+<div class="keypad">
+<button class="key" onclick="press('1')">1</button><button class="key" onclick="press('2')">2</button><button class="key" onclick="press('3')">3</button>
+<button class="key" onclick="press('4')">4</button><button class="key" onclick="press('5')">5</button><button class="key" onclick="press('6')">6</button>
+<button class="key" onclick="press('7')">7</button><button class="key" onclick="press('8')">8</button><button class="key" onclick="press('9')">9</button>
+<button class="key" onclick="clearCode()">⌫</button><button class="key" onclick="press('0')">0</button><button class="key" onclick="checkCode()">♡</button>
+</div><div id="message" class="message">A little secret, just for you ♡</div></div></div></div>
+</section>
+
+<!-- 1. The apology letter screen -->
+<section id="letter" class="page striped">
+<div class="striped-content">
+<div class="letter-layout">
+<div class="letter-photo"><img src="l7.jpeg"style="transform:rotate(90deg);" alt="A favourite memory"></div>
+<div class="letter-card"><h2>PRETIESTT GIRLLL ♡</h2>
+<p>I’m really sorry. I know I hurt you, and I hate that I made you sad. You mean so much to me, and my days feel dull when you’re upset with me. I’ve been thinking about what happened, and I understand where I went wrong. Your happiness matters more to me than being right. I promise to listen better and be more careful with my words aglii baar paka nahiii hoga never ever galati sayyy bhi nahi .</p>
+<div class="buttons"><button class="primary" onclick="showPage('sorry1')">Continue ♡</button></div></div>
+</div>
+</div></section>
+
+<!-- 2. I am Sorry -->
+<section id="sorry1" class="page striped"><div class="striped-content">
+<div class="pink-label">I am Sorry</div><div class="sticker-cat">🥺🐱</div>
+<div class="page-buttons"><button onclick="showPage('sorry2')">Aww, okay</button><button onclick="showPage('sorry2')">Not Accepted</button></div>
+</div></section>
+
+<!-- 3. Please -->
+<section id="sorry2" class="page striped"><div class="striped-content">
+<div class="pink-label">Pleaseeeeeee</div><div class="sticker-cat">🐹💗</div>
+<div class="page-buttons"><button onclick="showPage('sorry3')">Okay okay Fine</button><button onclick="showPage('sorry3')">No</button></div>
+</div></section>
+
+<!-- 4. Are you sure -->
+<section id="sorry3" class="page striped"><div class="striped-content">
+<div class="pink-label">Are you sure?</div><div class="sticker-cat">😭</div>
+<div class="page-buttons"><button onclick="showPage('sorry4')">Okay, forgiven</button><button onclick="showPage('sorry4')">Yes, I'm sure</button></div>
+</div></section>
+
+<!-- 5. Flowers -->
+<section id="sorry4" class="page striped"><div class="striped-content">
+<div class="pink-label">Flowers for you</div><div class="sticker-cat">🐱💐</div>
+<div class="page-buttons"><button onclick="showPage('sorry5')">Aww, thankyou, forgiven</button><button onclick="showPage('sorry5')">No</button></div>
+</div></section>
+
+<!-- 6. Cake -->
+<section id="sorry5" class="page striped"><div class="striped-content">
+<div class="pink-label">Okay Cake too....</div><div class="sticker-cat">🐱🎂</div>
+<div class="page-buttons"><button onclick="showPage('sorry6')">Cake?! I forgive you</button><button onclick="showPage('sorry6')">Still not enough</button></div>
+</div></section>
+
+<!-- 7. Momos -->
+<section id="sorry6" class="page striped"><div class="striped-content">
+<div class="pink-label">pepsiiiiiii?</div><div class="sticker-cat">🐱🍾 </div>
+<div class="page-buttons"><button onclick="showPage('sorry7')">Okay!! Fine</button><button onclick="showPage('sorry7')">NO</button></div>
+</div></section>
+
+<!-- 8. Leaving -->
+<section id="sorry7" class="page striped"><div class="striped-content">
+<div class="pink-label">Okay I’m leaving now, don’t miss me</div><div class="sticker-cat">🐱🧸</div>
+<div class="page-buttons"><button onclick="showPage('sorry8')">Wait, don’t go! Forgiven</button><button onclick="showPage('sorry8')">Okay Byeee</button></div>
+</div></section>
+
+<!-- 9. Final please -->
+<section id="sorry8" class="page striped"><div class="striped-content">
+<div class="pink-label">Pleaseeeeeeeee........</div><div class="sticker-cat">🥺🐱💗</div>
+<div class="page-buttons"><button class="primary" onclick="showPage('finalSorry')">Okay come back, apology accepted</button><button onclick="showPage('finalSorry')">Still No</button></div>
+<p class="tiny-note">One last please, from someone who loves you ♡</p>
+</div></section>
+
+<!-- Existing six-photo interface stays at the very end -->
+<section id="finalSorry" class="page">
+<span class="sticker flower">🌸</span><span class="sticker kiss">💋</span><span class="sticker heart-sticker">💗</span><span class="sticker ribbon">🎀</span>
+<div class="sorry-page"><div class="sorry-content">
+<h2 class="sorry-heading">Sorry Nubaisha</h2>
+<p class="sorry-sub">lassttt webpage hayyy ye limited time thaaaa warnaaaa orr add kardetaa plsss maaaf kardenn abbbbbbb plsssss  ♡</p>
+<div class="emoji-line">🥺 💗 😭 💕 😊 💖 🎀</div>
+<div class="memory-grid">
+<div class="memory-frame"><img src="l 1.jpeg" alt="">pretyyyyyyyyyy</div>
+<div class="memory-frame"><img src="l2.jpeg" alt="">dumbbbbb but still pyariii</div>
+<div class="memory-frame"><img src="l3.jpeg" alt="">chaterrrrrboxxxx </div>
+<div class="memory-frame"><img src="l4.jpeg" alt="">moood swing machine</div>
+<div class="memory-frame"><img src="l5.jpeg" alt="">pocket volcano</div>
+<div class="memory-frame"><img src="l6.jpeg" alt="">angryyyy birdddd</div>
+</div>
+<p class="apology-text">Please forgive me. I promise I’ll try my best not to hurt you like this again. You mean more to me than words can ever explain. ♡</p>
+<div class="sorry-repeat">SORRY · SORRY · SORRY · SORRY</div>
+<p class="signature">I KNOW KUCH GHNATAAY PEHLE HI YOU TOLDDD ME NOT TO BE COLD STILLLL I DID, SORRYYYYYYYY PLSSSSSSS MAAAAF KARDENNNN 🥺💗</p>
+<div class="emoji-line">💞 🌷 🫶🏻 💘 🎀 💓</div>
+<button class="back-button" onclick="showPage('home')">♡ BACK TO THE BEGINNING ♡</button>
+</div></div>
+</section>
+</main>
+<script>
+let code='';
+function showPage(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ document.getElementById(id).classList.add('active');
+ window.scrollTo({top:0,behavior:'smooth'});
+ if(id==='password'){code='';updateDisplay();document.getElementById('message').textContent='A little secret, just for you ♡';}
+}
+function updateDisplay(){document.getElementById('display').textContent='●'.repeat(code.length)+'○'.repeat(4-code.length);}
+function press(n){if(code.length<4){code+=n;updateDisplay();if(code.length===4)checkCode();}}
+function clearCode(){code='';updateDisplay();document.getElementById('message').textContent='Try again, sweetheart ♡';}
+function checkCode(){
+ if(code==='1010'){
+  document.getElementById('message').textContent='Correct! Opening your surprise... ♡';
+  setTimeout(()=>showPage('letter'),650);
+ }else{
+  document.getElementById('message').textContent='Wrong password! Try again ♡';
+  code='';setTimeout(updateDisplay,650);
+ }
+}
+</script>
+</body>
+</html>
